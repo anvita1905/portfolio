@@ -610,6 +610,11 @@ footer .logo-mark { width: 24px; height: 11px; }
 .timeline-item h3 { margin: 4px 0 12px; font-size: 1.4rem; }
 .timeline-poster { margin: 0; max-width: 320px; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
 .timeline-poster img { display: block; width: 100%; height: auto; }
+.timeline-note { margin: 14px 0 0; max-width: 60ch; }
+.photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; max-width: 560px; }
+.photo-grid img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; box-shadow: var(--shadow); }
+.donation-qr { margin: 16px 0 0; max-width: 240px; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
+.donation-qr img { display: block; width: 100%; height: auto; }
 
 /* ---- Plain-headings override (about, work, and content pages) ---- */
 .plain-headings h1,
