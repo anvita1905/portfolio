@@ -775,3 +775,9 @@ a:focus-visible, button:focus-visible, .theme-toggle:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
+
+/* ---- Share The Light title with logo ---- */
+.initiative-title { display: flex; align-items: center; gap: 18px; }
+.initiative-title h1 { margin: 0; }
+.initiative-logo { flex: none; width: 88px; height: 88px; border-radius: 16px; box-shadow: var(--shadow); }
+@media (max-width: 520px) { .initiative-logo { width: 64px; height: 64px; } .initiative-title { gap: 14px; } }
